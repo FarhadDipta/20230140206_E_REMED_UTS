@@ -1,37 +1,37 @@
-## TAMBAH BUKU
+# TAMBAH BUKU
 POST /api/books
-# HEADERS
+## HEADERS
 ![alt text](ss/image.png)
-# BODY
+## BODY
 ![alt text](ss/image-1.png)
 
-## LIHAT SEMUA BUKU
+# LIHAT SEMUA BUKU
 GET /api/books
 ![alt text](ss/image-2.png)
 
-## PINJAM BUKU + GEOLOCATION
+# PINJAM BUKU + GEOLOCATION
 POST /api/borrow
-# ADMIN
-# HEADERS
+## ADMIN
+## HEADERS
 ![alt text](ss/image-3.png)
-# BODY
+## BODY
 ![alt text](ss/image-4.png)
 
-# USER
-# HEADERS
+## USER
+## HEADERS
 ![alt text](ss/image-5.png)
-# BODY
+## BODY
 ![alt text](ss/image-6.png)
 
-## RIWAYAT PEMINJAMAN
+# RIWAYAT PEMINJAMAN
 GET /api/borrow/history
 ![alt text](ss/image-8.png)
 
-## SUSUNAN FILE DAN FOLDER
-![alt text](image.png)
+# SUSUNAN FILE DAN FOLDER
+![alt text](ss/asd2.png)
 
-## DATABASE
-# BOOKS
-![alt text](image-1.png)
-# BORROWLOGS
-![alt text](image-2.png)
+# DATABASE
+## BOOKS
+![alt text](ss/asd.png)
+## BORROWLOGS
+![alt text](ss/asd1.png)
